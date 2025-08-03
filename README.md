@@ -1,16 +1,34 @@
 # tic_toe_game
 
-A new Flutter project.
+# 🎮 Flutter Tic-Tac-Toe Game
 
-## Getting Started
+A simple yet attractive **Tic-Tac-Toe game** built using **Flutter** for both **Android & iOS**.  
+It features **two-player gameplay on the same device**, a **win counter**, **confetti celebrations**, and a **colorful gradient UI**.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
+- 👫 **Two-player mode** (Play with friends on the same device)
+- 🏆 **Scoreboard** (Tracks wins for X and O)
+- 🎉 **Confetti animation** when a player wins
+- 🎨 **Beautiful gradient background**
+- 📱 **Responsive design for mobile screens**
+- 🔄 **Restart button** to reset the board
+- 📢 **SnackBar notifications** for Win or Draw
+- 🎬 **Smooth animations** on tile taps
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠 Tech Stack
+- **Flutter** (Dart)
+- **Confetti Package** for celebration animation
+- **Animated Widgets** for smooth UI
+
+---
+
+## 🚀 How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/<your-username>/flutter-tic-tac-toe.git
+
